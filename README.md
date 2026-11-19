@@ -2,12 +2,11 @@
 
 ---
 
-## 📂 Proje Dosyaları (`midterm-project`)
+## 📂 Proje Dosyaları
 
 | Dosya Adı | Açıklama |
 | :--- | :--- |
-| 📄 [**`midterm-report.md`**](./midterm-report.md) | **Ana Ara Dönem Proje Raporu:** Projenin amacı ve hedefi, askeri tarihteki örnekleri (*Lichtsprecher 80, Hedy Lamarr FHSS, EMCON, TASMUS/Link-16*), radar sistemlerindeki karşılığı (*Sabit Eksenli Menzil-Hız Tespiti, LPI/LPD, Bilişsel Radar, Clutter/MTI*), tam malzeme listesi (BOM), pin bağlantı haritaları ve güncel kaynak kodları. |
-| 📘 [**`Eda_Nur_Yasdiman_İHA_Proje.docx`**](./Eda_Nur_Yasdiman_İHA_Proje.docx) | **MSÜ Tez Yazım Kılavuzu Formatında Proje Raporu (Word):** Denklemler, yüksek çözünürlüklü mimari/deneysel grafikler, donanım tabloları ve DOI/ISBN eksiksiz kaynakça içeren resmi proje raporu. |
+| 📄 [**Proje Raporu:**] Projenin amacı ve hedefi, askeri tarihteki örnekleri (*Lichtsprecher 80, Hedy Lamarr FHSS, EMCON, TASMUS/Link-16*), radar sistemlerindeki karşılığı (*Sabit Eksenli Menzil-Hız Tespiti, LPI/LPD, Bilişsel Radar, Clutter/MTI*), tam malzeme listesi (BOM), pin bağlantı haritaları ve güncel kaynak kodları. |
 | 📡 [**`TMR26_Verici_Saha_Radar_Mega2560.ino`**](./TMR26_Verici_Saha_Radar_Mega2560.ino) | **Saha / İHA Radar Verici Birimi (Arduino Mega 2560):** Sabit eksenli HC-SR04 + STM8S103 mesafe ve yaklaşma hızı ($\Delta d$) ölçümü, AES-128 şifreleme, 4 kanallı FHSS frekans atlama (`76, 85, 92, 104`), dinleme modlu gerçek RPD spektrum taraması (`0–6`), gömülü TinyML karar ağacı, KY-008 Lazer (EMCON/FSO) vericisi ve canlı seri port komut kontrolü (`E`, `N`, `T`). |
 | 🖥️ [**`TMR26_Alici_Komuta_Kontrol_Uno.ino`**](./TMR26_Alici_Komuta_Kontrol_Uno.ino) | **Yer Kontrol / Komuta Alıcı Birimi (Arduino Uno):** AES-128 şifre çözme, FHSS kanal senkronizasyonu, 4-pinli LM393 LDR (`DO: Pin 2`, `AO: A0`) optik lazer darbe alıcısı ve gerçek zamanlı USB-UART seri komuta terminali (`E`, `N` komut destekli). |
 
