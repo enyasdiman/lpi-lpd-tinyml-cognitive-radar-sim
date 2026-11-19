@@ -790,15 +790,3 @@ Bu çalışma; **Bilişsel Elektronik Harp (Cognitive EW)**, **Gömülü Makine 
 * **Üniversite BAP** (*Bilimsel Araştırma Projeleri - Yüksek Lisans Tez Desteği*) ve
 * **TEKNOFEST Haberleşme / Elektronik Harp Yarışmaları**  
 kapsamındaki öncelikli Ar-Ge çağrı başlıklarıyla doğrudan örtüşmektedir.
-
----
-
-## 📂 Depo (Repository) Dosya İndeksi
-
-| Dosya Adı | Açıklama |
-| :--- | :--- |
-| [`midterm-report.md`](./midterm-report.md) | Projeye ait tüm soru-cevapları, askeri tarih/radar analizini, malzeme listesini (BOM), pin tablolarını ve kaynak kodları içeren detaylı proje raporu. |
-| [`Eda_Nur_Yasdiman_İHA_Proje.docx`](./Eda_Nur_Yasdiman_İHA_Proje.docx) | MSÜ Tez Yazım Kılavuzu formatında hazırlanmış resmi Word proje raporu. |
-| [`TMR26_Verici_Saha_Radar_Mega2560.ino`](./TMR26_Verici_Saha_Radar_Mega2560.ino) | **1. İstasyon (Saha / İHA Radar Verici Birimi):** Arduino Mega 2560 için sabit eksenli ultrasonik radar, AES-128 şifreleme, FHSS, gerçek RPD ölçümü, TinyML ve KY-008 Lazer (EMCON) verici kaynak kodu. |
-| [`TMR26_Alici_Komuta_Kontrol_Uno.ino`](./TMR26_Alici_Komuta_Kontrol_Uno.ino) | **2. İstasyon (Yer Kontrol / Komuta Alıcı Birimi):** Arduino Uno için AES-128 şifre çözme, FHSS senkronizasyon, LM393 LDR optik lazer alıcı ve seri komuta terminali kaynak kodu. |
-| [`README.md`](./README.md) | GitHub depo ana sayfası ve hızlı başlangıç dokümantasyonu. |
