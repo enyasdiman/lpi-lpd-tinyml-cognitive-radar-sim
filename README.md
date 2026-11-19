@@ -1,9 +1,5 @@
 # 🛡️ TMR-26: LPI/LPD Destekli, TinyML Tabanlı Çift Modlu (RF & FSO Lazer) Taktik Haberleşme ve Bilişsel Radar Simülatörü
 
-**Hazırlayan:** Eda Nur YASDIMAN  
-**Anabilim Dalı / Ders:** Askerî Elektronik Sistemleri Ana Bilim Dalı — İHA Teknolojileri Dersi  
-**Detaylı Ara Dönem Raporu:** 👉 [**`midterm-report.md`**](./midterm-report.md)
-
 ---
 
 ## 📂 Proje Dosyaları (`midterm-project`)
