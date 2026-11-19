@@ -1,4 +1,4 @@
-# 🛡️ TMR-26: LPI/LPD Destekli, TinyML Tabanlı Çift Modlu (RF & FSO Lazer) Taktik Haberleşme ve Bilişsel Radar Simülatörü — Proje Raporu (`midterm-report.md`)
+# 🛡️ TMR-26: LPI/LPD Destekli, TinyML Tabanlı Çift Modlu (RF & FSO Lazer) Taktik Haberleşme ve Bilişsel Radar Simülatörü — Proje Raporu
 
 **Proje Kodu:** TMR-26 (*Tactical Multi-Mode Radar & Resilient Communication Simulator*)  
 **Kapsam:** İnsansız Hava Araçları (İHA), Taktik Saha Muhaberesi, Elektronik Harp (EH / ECCM), Bilişsel Radar (TinyML), Kriptografi (AES-128), Serbest Uzay Optik Haberleşmesi (FSO / EMCON)  
