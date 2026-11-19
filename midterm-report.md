@@ -1,7 +1,5 @@
 # 🛡️ TMR-26: LPI/LPD Destekli, TinyML Tabanlı Çift Modlu (RF & FSO Lazer) Taktik Haberleşme ve Bilişsel Radar Simülatörü — Proje Raporu (`midterm-report.md`)
 
-**Hazırlayan:** Eda Nur YASDIMAN  
-**Anabilim Dalı / Ders:** Askerî Elektronik Sistemleri Ana Bilim Dalı — İHA Teknolojileri Dersi  
 **Proje Kodu:** TMR-26 (*Tactical Multi-Mode Radar & Resilient Communication Simulator*)  
 **Kapsam:** İnsansız Hava Araçları (İHA), Taktik Saha Muhaberesi, Elektronik Harp (EH / ECCM), Bilişsel Radar (TinyML), Kriptografi (AES-128), Serbest Uzay Optik Haberleşmesi (FSO / EMCON)  
 **Geliştirme Ortamı ve Donanımlar:** Arduino Mega 2560 (Saha/İHA Radar Verici Birimi), Arduino Uno (Yer Kontrol/Komuta Alıcı Birimi), 2x nRF24L01+ PA+LNA (2.4 GHz ISM), STM8S103 + HC-SR04 Sabit Eksenli Ultrasonik Radar, KY-008 Lazer Verici (650 nm) & LM393 LDR Optik Alıcı
