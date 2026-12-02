@@ -19,3 +19,9 @@ Sistem çalışırken Arduino IDE **Serial Monitor (9600 baud)** üzerinden aşa
 * **`N` (Normal Çift Modlu Çalışma):** 2,4 GHz AES-128 şifreli RF + 4 kanallı FHSS frekans atlama ve aktif lazer pilot hattı birlikte çalışır.
 * **`E` (Manuel EMCON / Radyo Sessizliği & Jammer Testi):** RF vericisi tamamen susturulur (`RF KAPALI`); hedef mesafe verisi sadece **KY-008 Optik Lazer (FSO)** ışık darbeleriyle karşıdaki **LM393 LDR** alıcıya iletilir.
 * **`T` (TinyML Otomatik Karar Ağacı Testi):** Ultrasonik sensöre el yaklaştırmaya gerek kalmadan `135 cm -> 95 cm -> 68 cm -> 45 cm -> 24 cm -> 16 cm` senaryolarını sırayla simüle ederek TinyML karar ağacının **`S0-GUVENLI`**, **`S1-IKAZ`** ve **`S2-KRITIK!`** sınıflarını canlı olarak doğrular.
+
+---
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) altında açık kaynaklıdır (`Copyright (c) 2026 Eda Nur Yasdıman`).
